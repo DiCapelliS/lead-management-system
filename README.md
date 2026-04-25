@@ -1,13 +1,3 @@
-# lead-management-system
-Automated system to capture, qualify, and follow up leads using workflows
-User submits form → Webhook (n8n) → Store lead → Classify → Send message → Follow-up
-lead-management-system/
-│── README.md
-│── workflow.json
-│── examples/
-│     └── leads_sample.csv
-│── prompts/
-│     └── classification_prompt.txt
 # Lead Management & Automation System
 
 This project demonstrates an automated workflow for capturing, classifying, and managing leads using automation tools.
@@ -55,8 +45,7 @@ User Input → Webhook → n8n → Classification → Storage → Follow-up
 ---
 
 ## System Architecture
-
-![System Workflow](<img width="2165" height="1209" alt="Image_1 (3)" src="https://github.com/user-attachments/assets/4e7c76a2-a326-4d05-918b-b4ae43a31943" />)
+(<img width="2165" height="1209" alt="Image_1 (3)" src="https://github.com/user-attachments/assets/4e7c76a2-a326-4d05-918b-b4ae43a31943" />)
 
 ---
 
