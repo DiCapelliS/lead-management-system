@@ -98,7 +98,13 @@ Built to demonstrate real-world application of automation in lead management sys
 Work in progress – initial functional version.
 
 ---
+## Business Value
 
+This system helps companies:
+- Reduce manual lead handling  
+- Increase response speed  
+- Improve conversion rates
+  
 ## Author
 
 Absalão Silva  
