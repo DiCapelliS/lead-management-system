@@ -45,7 +45,7 @@ User Input → Webhook → n8n → Classification → Storage → Follow-up
 ---
 
 ## System Architecture
-(<img width="2165" height="1209" alt="Image_1 (3)" src="https://github.com/user-attachments/assets/4e7c76a2-a326-4d05-918b-b4ae43a31943" />)
+<img width="2165" height="1209" alt="Image_1 (3)" src="https://github.com/user-attachments/assets/4e7c76a2-a326-4d05-918b-b4ae43a31943" />
 
 ---
 
